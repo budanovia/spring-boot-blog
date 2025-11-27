@@ -11,6 +11,7 @@ public class Article {
 
     private String title;
     private String content;
+    private String tag;
 
     public Article() {}
 
@@ -18,6 +19,12 @@ public class Article {
 
         this.title = title;
         this.content = content;
+    }
+
+    public Article(String title, String content, String tag) {
+        this.title = title;
+        this.content = content;
+        this.tag = tag;
     }
 
     /*public Article(Long id, String title, String content) {
@@ -49,6 +56,14 @@ public class Article {
 
     public void setContent(String content) {
         this.content = content;
+    }
+
+    public String getTag() {
+        return tag;
+    }
+
+    public void setTag(String tag) {
+        this.tag = tag;
     }
 
     // fields, getters and setters
